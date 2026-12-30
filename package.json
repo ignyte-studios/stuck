@@ -1,0 +1,35 @@
+{
+  "name": "slightly-stuck",
+  "version": "0.1.0",
+  "scripts": {
+    "test": "vitest run",
+    "dev": "vite",
+    "build": "vite build",
+    "page": "vite build --mode preview-page",
+    "check": "svelte-check --tsconfig ./tsconfig.json && tsc -p worker",
+    "balance": "tsx scripts/balance.ts",
+    "deploy": "vite build && wrangler deploy",
+    "dev:server": "wrangler dev"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261227.1",
+    "@sveltejs/ts-content-mapper": "^0.2.2",
+    "@sveltejs/vite-plugin-svelte": "^7.4.0",
+    "playwright-core": "^1.66.1",
+    "svelte-check": "^4.8.2",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.177.0"
+  },
+  "dependencies": {
+    "@fontsource/saira-semi-condensed": "^6.0.1",
+    "@fontsource/saira-stencil-one": "^6.0.1",
+    "pixi.js": "^8.24.0",
+    "svelte": "^5.63.1"
+  },
+  "type": "module",
+  "private": true
+}
